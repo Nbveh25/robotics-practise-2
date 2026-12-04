@@ -35,6 +35,7 @@ python3 train.py --exp_name no_floor_collision_x10
 - `mean_reward` = 1721.3 (+24.3% к baseline)
 - SR = 8/10 (−2 эпизода к baseline)
 - Время обучения = 7180 сек
+- [Ролик с 10 эпизодами](https://disk.360.yandex.ru/i/Bh1j1bS6z-JsCQ)
 
 ### Подтверждение по `mean_reward`
 
