@@ -83,6 +83,11 @@ def main():
 
     env_cfg = registry.get_default_config(ENV_NAME)
     apply_mjx_overrides_to_playground_cfg(env_cfg)
+    # --- Эксперимент: усиление веса no_floor_collision ---
+    print("scales ДО:", env_cfg.reward_config.scales)
+    # env_cfg.reward_config.scales.no_floor_collision = 2.5
+    print("scales ПОСЛЕ:", env_cfg.reward_config.scales)
+    # -----------------------------------------------------
     raw_env = registry.load(ENV_NAME, config=env_cfg)
 
     brax_env = wrapper_torch.RSLRLBraxWrapper(
