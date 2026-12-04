@@ -1,0 +1,1 @@
+*Эксперимент: no_floor_collision_x10*
